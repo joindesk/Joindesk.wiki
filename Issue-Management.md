@@ -1,8 +1,9 @@
 # Issue features
 
 * Checklist
-* Attachments
+* Attachments (Drag and Drop / Select file and upload)
 * Issue Linking
+* Web links
 * Time Tracking
 * Comments
 * Priority
